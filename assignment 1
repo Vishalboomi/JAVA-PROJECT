@@ -1,0 +1,11 @@
+package project;
+
+public class SmartDevice implements AutoCloseable {
+    public SmartDevice() {
+        System.out.println("Device connected to the network.");
+    }
+    @Override
+    public void close() {
+        System.out.println("Device disconnected from the network. Resources cleaned!");
+    }
+}
